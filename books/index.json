@@ -1,5 +1,16 @@
 [
  {
+  "slug": "combray",
+  "title": "Combray",
+  "author": "Marcel Proust",
+  "year": 1913,
+  "blurb": "The opening of À la recherche du temps perdu, heavily simplified: waking in the dark not knowing where you are, a stolen goodnight kiss, a madeleine dipped in tea that brings back a whole lost childhood, and two walks that seemed like separate worlds.",
+  "level": "B2 grammar · memory and childhood",
+  "added": "2026-12-10T14",
+  "words": 1437,
+  "chapters": 9
+ },
+ {
   "slug": "bougainville",
   "title": "Supplément au voyage de Bougainville",
   "author": "Denis Diderot",

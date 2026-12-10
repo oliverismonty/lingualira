@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" preserveAspectRatio="xMidYMid slice">
+ <rect width="420" height="200" fill="#1d1d1f"/>
+ <!-- three steeples on the plain, far off -->
+ <g fill="none" stroke="#f2f0eb" stroke-width="1" opacity=".55">
+  <path d="M0 120 H420"/>
+  <path d="M278 120 V92 L284 64 L290 92 V120M300 120 V96 L305 72 L310 96 V120M352 120 V100 L356 82 L360 100 V120"/>
+ </g>
+ <!-- teacup and saucer -->
+ <g fill="none" stroke="#f2f0eb" stroke-width="1.5" stroke-linejoin="round">
+  <path d="M96 150 C 120 160 200 160 224 150"/>
+  <path d="M116 112 H204 C 204 136 186 148 160 148 C 134 148 116 136 116 112 Z" fill="#1d1d1f"/>
+  <path d="M204 118 C 222 116 224 136 200 138"/>
+  <path d="M146 102 C 140 92 152 86 146 76M170 102 C 164 92 176 86 170 76" opacity=".6"/>
+ </g>
+ <!-- the madeleine, in red -->
+ <path d="M226 160 C 228 140 266 140 268 160 Z" fill="#ff6a52"/>
+ <g stroke="#1d1d1f" stroke-width="1.2"><path d="M236 160 L240 147M247 160 L247 144M258 160 L254 147"/></g>
+</svg>
