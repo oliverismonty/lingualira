@@ -1,5 +1,16 @@
 [
  {
+  "slug": "peau-de-chagrin",
+  "title": "La Peau de chagrin",
+  "author": "Honoré de Balzac",
+  "year": 1831,
+  "blurb": "A ruined young man is given a magic skin that grants every wish. The catch: it shrinks with each one, and so does his life. A dark fable about desire, power and the impossibility of wanting nothing.",
+  "level": "B2 grammar · fantastic novel",
+  "added": "2026-12-10T10",
+  "words": 1629,
+  "chapters": 10
+ },
+ {
   "slug": "reveries",
   "title": "Rêveries du promeneur solitaire",
   "author": "Jean-Jacques Rousseau",

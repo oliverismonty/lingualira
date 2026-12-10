@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" preserveAspectRatio="xMidYMid slice">
+ <rect width="420" height="200" fill="#1d1d1f"/>
+ <!-- traced outlines of the skin, each one smaller -->
+ <g fill="none" stroke="#f2f0eb" stroke-dasharray="3 4">
+  <path d="M120 40 C 170 22 250 22 300 40 C 330 70 330 130 300 160 C 250 178 170 178 120 160 C 90 130 90 70 120 40 Z" stroke-width="1" opacity=".35"/>
+  <path d="M140 56 C 180 42 240 42 280 56 C 302 80 302 120 280 144 C 240 158 180 158 140 144 C 118 120 118 80 140 56 Z" stroke-width="1" opacity=".55"/>
+ </g>
+ <!-- the skin itself -->
+ <path d="M164 74 C 192 64 228 64 256 74 C 270 90 270 110 256 126 C 228 136 192 136 164 126 C 150 110 150 90 164 74 Z" fill="none" stroke="#f2f0eb" stroke-width="1.6"/>
+ <g stroke="#f2f0eb" stroke-width="1" opacity=".7"><path d="M178 92 H242M182 100 H238M186 108 H234"/></g>
+ <circle cx="210" cy="84" r="3.4" fill="#ff6a52"/>
+</svg>
