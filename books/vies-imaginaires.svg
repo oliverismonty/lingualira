@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" preserveAspectRatio="xMidYMid slice">
+ <rect width="420" height="200" fill="#1d1d1f"/>
+ <!-- Uccello's perspective grid -->
+ <g stroke="#f2f0eb" stroke-width=".8" opacity=".45" fill="none">
+  <path d="M210 70 L0 200M210 70 L70 200M210 70 L140 200M210 70 L210 200M210 70 L280 200M210 70 L350 200M210 70 L420 200"/>
+  <path d="M60 162 H360M102 136 H318M136 116 H284M160 101 H260M178 90 H242"/>
+ </g>
+ <!-- a polyhedral ring (mazzocchio) floating above -->
+ <g fill="none" stroke="#f2f0eb" stroke-width="1.2">
+  <ellipse cx="210" cy="56" rx="62" ry="20"/>
+  <ellipse cx="210" cy="56" rx="38" ry="11"/>
+  <path d="M148 56 L172 56M248 56 L272 56M210 36 V45M210 67 V76M166 42 L183 48M254 42 L237 48M166 70 L183 64M254 70 L237 64"/>
+ </g>
+ <circle cx="210" cy="70" r="4" fill="#ff6a52"/>
+</svg>
