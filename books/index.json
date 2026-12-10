@@ -1,5 +1,16 @@
 [
  {
+  "slug": "bougainville",
+  "title": "Supplément au voyage de Bougainville",
+  "author": "Denis Diderot",
+  "year": 1772,
+  "blurb": "Two friends stuck in the Paris fog read a secret supplement to a famous voyage. A Tahitian elder curses the Europeans for bringing property, and a priest staying with a Tahitian family can't explain why his God made laws nobody obeys.",
+  "level": "B2 grammar · philosophical dialogue",
+  "added": "2026-12-10T13",
+  "words": 1223,
+  "chapters": 8
+ },
+ {
   "slug": "vies-imaginaires",
   "title": "Vies imaginaires",
   "author": "Marcel Schwob",
