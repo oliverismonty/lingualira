@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" preserveAspectRatio="xMidYMid slice">
+ <rect width="420" height="200" fill="#1d1d1f"/>
+ <!-- Flemish stepped gables -->
+ <g fill="none" stroke="#f2f0eb" stroke-width="1.2" stroke-linejoin="round">
+  <path d="M40 170 V120 h10 v-10 h10 v-10 h10 v10 h10 v10 h10 v50"/>
+  <path d="M100 170 V110 h8 v-10 h8 v-12 h12 v12 h8 v10 h8 v60"/>
+  <path d="M250 170 V118 h10 v-10 h10 v-10 h10 v10 h10 v10 h10 v52"/>
+  <path d="M320 170 V126 h10 v-10 h20 v10 h10 v44"/>
+  <!-- church tower -->
+  <path d="M180 170 V70 h40 v100M180 70 L200 30 L220 70"/>
+  <path d="M194 100 h12 v18 h-12 Z"/>
+ </g>
+ <path d="M20 170 H400" stroke="#f2f0eb" stroke-width="1"/>
+ <!-- a gas pipe running under the street -->
+ <path d="M20 182 H400" stroke="#f2f0eb" stroke-width="1" stroke-dasharray="6 5" opacity=".5"/>
+ <!-- lamppost with the one red flame -->
+ <path d="M370 170 V128 M364 128 h12" stroke="#f2f0eb" stroke-width="1.2"/>
+ <path d="M370 112 C 364 120 365 126 370 127 C 375 126 376 120 370 112 Z" fill="#ff6a52"/>
+</svg>
