@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" preserveAspectRatio="xMidYMid slice">
+ <rect width="420" height="200" fill="#1d1d1f"/>
+ <g fill="#f2f0eb" opacity=".55"><circle cx="30" cy="160" r="1"/><circle cx="90" cy="20" r="1"/><circle cx="160" cy="170" r=".8"/><circle cx="250" cy="24" r="1"/><circle cx="380" cy="30" r=".8"/><circle cx="400" cy="160" r="1"/><circle cx="60" cy="90" r=".8"/></g>
+ <!-- comet tail -->
+ <g fill="none" stroke="#f2f0eb" stroke-linecap="round">
+  <path d="M120 70 L360 20" stroke-width="1.2" opacity=".7"/>
+  <path d="M122 76 L370 44" stroke-width="1" opacity=".5"/>
+  <path d="M120 82 L360 70" stroke-width=".8" opacity=".35"/>
+ </g>
+ <circle cx="116" cy="76" r="8" fill="none" stroke="#f2f0eb" stroke-width="1.4"/>
+ <!-- the Earth, small, with its curve -->
+ <circle cx="80" cy="150" r="22" fill="none" stroke="#f2f0eb" stroke-width="1.4"/>
+ <path d="M62 140 C 72 146 84 138 96 144M64 158 C 76 152 88 162 98 156" fill="none" stroke="#f2f0eb" stroke-width=".9" opacity=".6"/>
+ <!-- the comet's red core -->
+ <circle cx="116" cy="76" r="3.4" fill="#ff6a52"/>
+</svg>
