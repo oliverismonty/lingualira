@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" preserveAspectRatio="xMidYMid slice">
+ <rect width="420" height="200" fill="#1d1d1f"/>
+ <!-- stars -->
+ <g fill="#f2f0eb" opacity=".6"><circle cx="40" cy="30" r="1"/><circle cx="96" cy="64" r=".8"/><circle cx="150" cy="22" r="1"/><circle cx="230" cy="50" r=".8"/><circle cx="380" cy="120" r="1"/><circle cx="60" cy="110" r=".8"/><circle cx="200" cy="96" r=".8"/></g>
+ <!-- the Moon with craters -->
+ <circle cx="320" cy="58" r="34" fill="none" stroke="#f2f0eb" stroke-width="1.4"/>
+ <g fill="none" stroke="#f2f0eb" stroke-width=".9" opacity=".7"><circle cx="308" cy="48" r="6"/><circle cx="330" cy="70" r="8"/><circle cx="334" cy="44" r="3"/></g>
+ <!-- trajectory arc -->
+ <path d="M110 176 C 150 110 220 70 282 66" fill="none" stroke="#f2f0eb" stroke-width="1" stroke-dasharray="4 5" opacity=".6"/>
+ <!-- the hill and cannon mouth -->
+ <path d="M0 192 C 60 170 160 170 220 192" fill="none" stroke="#f2f0eb" stroke-width="1.3"/>
+ <path d="M100 180 h20" stroke="#f2f0eb" stroke-width="2"/>
+ <!-- the projectile in red -->
+ <g transform="translate(232 78) rotate(-28)"><path d="M-8 -4 h12 l6 4 l-6 4 h-12 Z" fill="#ff6a52"/></g>
+</svg>
