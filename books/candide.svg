@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" preserveAspectRatio="xMidYMid slice">
+ <rect width="420" height="200" fill="#1d1d1f"/>
+ <!-- garden rows receding -->
+ <g stroke="#f2f0eb" stroke-width="1" opacity=".5" fill="none">
+  <path d="M0 180 C 120 160 300 160 420 180M0 160 C 130 144 290 144 420 160M30 142 C 150 130 270 130 390 142M80 128 C 170 120 250 120 340 128"/>
+ </g>
+ <!-- spade in the earth -->
+ <g fill="none" stroke="#f2f0eb" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M150 40 V124"/><path d="M140 40 H160"/>
+  <path d="M140 124 H160 L156 150 C 154 156 146 156 144 150 Z"/>
+ </g>
+ <!-- small sprouts -->
+ <g fill="none" stroke="#f2f0eb" stroke-width="1.2" stroke-linecap="round">
+  <path d="M220 146 V132M220 136 C 212 132 210 126 214 124M220 134 C 228 130 230 124 226 122"/>
+  <path d="M270 144 V134M270 137 C 264 134 263 129 266 128M270 136 C 276 133 277 128 274 127"/>
+  <path d="M316 146 V136M316 139 C 310 136 309 131 312 130M316 138 C 322 135 323 130 320 129"/>
+ </g>
+ <!-- the one red fruit -->
+ <circle cx="220" cy="118" r="5" fill="#ff6a52"/>
+</svg>
